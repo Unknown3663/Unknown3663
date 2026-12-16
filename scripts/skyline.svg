@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 -20 860 264" role="img" aria-labelledby="title desc">
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 -20 860 264" role="img" aria-labelledby="title desc">
   <title id="title">Ezzat’s GitHub skyline</title>
   <desc id="desc">$total contributions, $span. Each building is a week, oldest on the left. More lit floors mean more contributions.</desc>
   <style>
+    #still:target * { animation: none !important; }
     @media (prefers-reduced-motion: no-preference) {
       #boat { animation: sail 18s ease-in-out infinite alternate; }
       #stars { animation: shine 4s ease-in-out infinite alternate; }

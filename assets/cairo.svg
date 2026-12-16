@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 560" width="1254" height="560" role="img" aria-labelledby="title">
+<svg id="still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 560" width="1254" height="560" role="img" aria-labelledby="title">
   <title id="title">Ezzat at sunset over the Nile</title>
   <style>
+    #still:target * { animation: none !important; }
     @media (prefers-reduced-motion: no-preference) {
       .spark { animation: spark 5s ease-in-out infinite; transform-origin: 0 0; }
       .glint { animation: spark 8s ease-in-out -3s infinite; transform-origin: 0 0; }

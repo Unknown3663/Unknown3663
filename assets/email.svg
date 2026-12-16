@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="418" height="565" viewBox="0 0 418 565" role="img" aria-labelledby="title">
+<svg id="still" xmlns="http://www.w3.org/2000/svg" width="418" height="565" viewBox="0 0 418 565" role="img" aria-labelledby="title">
   <title id="title">Email</title>
   <style>
+    #still:target * { animation: none !important; }
     @media (prefers-reduced-motion: no-preference) {
       .light { animation: glow 7s ease-in-out -4.6s infinite; }
     }

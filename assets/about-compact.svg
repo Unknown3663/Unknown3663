@@ -8,8 +8,8 @@
     <g font-size="25" fill="#f4eee5">
       <text x="290" y="111">I’m a developer from Cairo. I build websites</text>
       <text x="290" y="144">in Arabic and English as <tspan fill="#ffbe61" font-weight="bold">ZezoDev.</tspan></text>
-      <text x="290" y="191">I study Tourism Guidance, built my university</text>
-      <text x="290" y="224">museum’s website and play guitar.</text>
+      <text x="290" y="191">I study Tourism Guidance and built the site</text>
+      <text x="290" y="224">for our museum. I also play guitar.</text>
     </g>
     <g fill="#ffc574" font-size="23" font-weight="bold">
       <text x="290" y="287">TypeScript　·　React　·　Next.js</text>
