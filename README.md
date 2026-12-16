@@ -1,59 +1,29 @@
-<h1 align="center">Hi, I’m Ezzat.</h1>
-<p align="center"><strong>AI Builder &amp; Digital Creator</strong> · Egypt · Arch Linux · Guitar</p>
-
-<h3 align="center"><code>unknown@github ~ $ ./contributions.sh</code></h3>
 <p align="center">
-  <a href="https://github.com/Unknown3663?tab=overview"><img src="assets/contrib-heatmap.svg" width="860" alt="My contribution calendar, generated from real public GitHub data and refreshed daily" /></a>
+  <img src="assets/cairo.webp" width="100%" alt="Ezzat Maged at sunset over the Nile in Cairo, with a laptop and guitar" />
 </p>
 
-<h3 align="center"><code>unknown@github ~ $ whoami</code></h3>
-<table align="center">
-  <tr>
-    <td valign="top"><img src="assets/arch-ascii.svg" width="370" alt="An animated small Arch Linux ASCII logo — I use Arch, btw" /></td>
-    <td valign="top"><img src="assets/info-card.svg" width="490" alt="Ezzat: AI Builder and Digital Creator from Egypt, studying Tourism Guidance, learning JavaScript, using Arch Linux, and playing guitar" /></td>
-  </tr>
-</table>
+<h3 align="center">Hi, I’m Ezzat &nbsp; ✦ &nbsp; <bdi dir="rtl">أهلًا، أنا عزت</bdi></h3>
 
-I’m a Tourism Guidance student from Egypt who enjoys turning ideas into web projects with AI. I’m learning JavaScript and front-end fundamentals as I go, tinkering with Linux, and making time for guitar.
-
-### `~/toolbox`
-
-<p>
-  <strong>Learning &amp; Building With</strong><br />
-  <img src="assets/icons/javascript.svg" width="32" height="32" title="JavaScript" alt="JavaScript" />&nbsp;
-  <img src="assets/icons/react.svg" width="32" height="32" title="React" alt="React" />&nbsp;
-  <img src="assets/icons/nodejs.svg" width="32" height="32" title="Node.js" alt="Node.js" />&nbsp;
-  <img src="assets/icons/html5.svg" width="32" height="32" title="HTML5" alt="HTML5" />&nbsp;
-  <img src="assets/icons/css.svg" width="32" height="32" title="CSS" alt="CSS" />
+<p align="center">
+  I’m a developer from Cairo. I build Arabic and English websites as <a href="https://zezo.is-cool.dev/"><strong>ZezoDev</strong></a>.<br />
+  I study Tourism Guidance, which led me to build our university museum’s website.
 </p>
 
-<p>
-  <strong>AI Tools</strong><br />
-  <img src="assets/icons/anthropic.svg" width="32" height="32" title="Claude Code" alt="Claude Code" />&nbsp;
-  <img src="assets/icons/codex.svg" width="32" height="32" title="Codex" alt="Codex" />&nbsp;
-  <img src="assets/icons/antigravity.svg" width="32" height="32" title="Antigravity" alt="Antigravity" />&nbsp;
-  <img src="assets/icons/opencode.svg" width="32" height="32" title="OpenCode" alt="OpenCode" />
+<!-- Keep the three links touching so the desk stays seamless. -->
+<p align="center">
+  <a href="https://zezo.is-cool.dev/"><img src="assets/portfolio.webp" width="33.33%" alt="Explore my portfolio at ZezoDev" /></a><a href="mailto:ezzatmagedsamir@gmail.com"><img src="assets/email.webp" width="33.33%" alt="Email me at ezzatmagedsamir@gmail.com" /></a><a href="https://www.instagram.com/zez0dev/"><img src="assets/instagram.webp" width="33.33%" alt="Instagram @zez0dev" /></a>
 </p>
 
-<p>
-  <strong>Dev &amp; OS</strong><br />
-  <img src="assets/icons/git.svg" width="32" height="32" title="Git" alt="Git" />&nbsp;
-  <img src="assets/icons/github.svg" width="32" height="32" title="GitHub" alt="GitHub" />&nbsp;
-  <img src="assets/icons/linux.svg" width="32" height="32" title="Linux" alt="Linux" />&nbsp;
-  <img src="assets/icons/archlinux.svg" width="32" height="32" title="Arch Linux" alt="Arch Linux" />&nbsp;
-  <img src="assets/icons/vscode.svg" width="32" height="32" title="Visual Studio Code" alt="Visual Studio Code" />
+<p align="center">
+  <code>TypeScript</code> &nbsp; <code>React</code> &nbsp; <code>Next.js</code> &nbsp; <code>GSAP</code> &nbsp; <code>Supabase</code> &nbsp; <code>Arch&nbsp;Linux</code>
 </p>
 
-
-### `~/outside-the-terminal`
-
-I enjoy experimenting with Linux distros, breaking things, and figuring out how to fix them. Away from the screen, you’ll probably find me playing guitar.
-
-### `~/connect`
-
-<p>
-  <a href="https://www.instagram.com/zez0dev/"><img src="assets/icons/instagram.svg" width="34" height="34" title="Instagram: @zez0dev" alt="Instagram: @zez0dev" /></a>&nbsp;
-  <a href="mailto:ezzatmagedsamir@gmail.com"><img src="assets/icons/email.svg" width="34" height="34" title="Email Ezzat" alt="Email Ezzat" /></a>
+<p align="center">
+  I prototype with AI. I can lose an evening fine-tuning a scroll animation.<br />
+  When I close the laptop, I’m usually trying to nail a guitar riff.
 </p>
 
-Discord: `unknown.3663` · [Email](mailto:ezzatmagedsamir@gmail.com) · [Instagram](https://www.instagram.com/zez0dev/)
+<p align="center">
+  <img src="assets/contrib-heatmap.svg" width="100%" alt="My GitHub activity over the past year, drawn as Cairo’s skyline along the Nile" /><br />
+  One building per week. More contributions light up more windows. &nbsp; <a href="scripts/update_contributions.py">See the code ↗</a>
+</p>

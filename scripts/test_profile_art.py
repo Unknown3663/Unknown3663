@@ -18,14 +18,25 @@ class ProfileArtTest(unittest.TestCase):
         days = parse_calendar(html)
         self.assertEqual(sum(count for _, _, count in days), 1234)
         svg = ET.fromstring(render(days))
-        cells = svg.findall('.//{http://www.w3.org/2000/svg}rect[@class="day"]')
-        self.assertEqual(len(cells), 367)
-        self.assertEqual(cells[0].attrib["y"], "65")  # Sunday starts the top row.
-        self.assertTrue(all(float(cell.attrib["x"]) + 11 < 860 for cell in cells))
-        self.assertIn("1,234 contributions", render(days))
+        weeks = svg.findall('.//{*}g[@class="week"]')
+        self.assertEqual(len(weeks), 53)
+        self.assertEqual(weeks[0].find('{*}title').text, "Week of 2025-10-05: 1,234 contributions")
+        self.assertEqual(weeks[0].find('{*}rect[@fill="url(#windows)"]').get("height"), "104")
+        self.assertIn("1,234 contributions", svg.find("{*}desc").text)
         for invalid in ("", html.replace("No contributions", "unknown"), html.replace('data-level="4"', 'data-level="9"'), html + html):
             with self.assertRaises(ValueError):
                 parse_calendar(invalid)
+
+    def test_sunday_boundary_and_quiet_year(self):
+        saturday = date(2026, 1, 3)
+        days = [(saturday + timedelta(days=i), 0, 0) for i in range(371)]
+        svg = ET.fromstring(render(days))
+        lights = './/{*}rect[@fill="url(#windows)"]'
+        self.assertEqual([r.get("height") for r in svg.findall(lights)], ["0"] * 54)
+        days[0] = (saturday, 1, 1)
+        days[1] = (saturday + timedelta(days=1), 4, 100)
+        svg = ET.fromstring(render(days))
+        self.assertEqual([r.get("height") for r in svg.findall(lights)[:2]], ["4", "104"])
 
 
 if __name__ == "__main__":

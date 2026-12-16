@@ -2,14 +2,14 @@
 
 import argparse
 from datetime import date, timedelta
-from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 import re
+from string import Template
 from urllib.request import Request, urlopen
 
 OUTPUT = Path(__file__).resolve().parents[1] / "assets/contrib-heatmap.svg"
-PALETTE = ("#21262d", "#0e4429", "#006d32", "#26a641", "#39d353")
+SKYLINE = Path(__file__).with_name("skyline.svg")
 
 
 class Calendar(HTMLParser):
@@ -25,7 +25,7 @@ class Calendar(HTMLParser):
         if tag == "td" and "data-date" in attrs:
             day = date.fromisoformat(attrs["data-date"])
             level = int(attrs["data-level"])
-            if not 0 <= level < len(PALETTE) or day in self.days:
+            if not 0 <= level <= 4 or day in self.days:
                 raise ValueError("Invalid or duplicate calendar day")
             self.days[day] = (attrs["id"], level)
         if tag == "tool-tip":
@@ -64,36 +64,32 @@ def parse_calendar(html):
 
 
 def render(days):
-    start = days[0][0] - timedelta(days=(days[0][0].weekday() + 1) % 7)
-    total = sum(count for _, _, count in days)
-    span = f"{days[0][0].isoformat()} to {days[-1][0].isoformat()}"
-    svg = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-labelledby="title desc">
-<title id="title">Unknown3663's contribution calendar</title>
-<desc id="desc">{total:,} contributions from {span}. Refreshed from GitHub's public calendar.</desc>
-<style>
-text {{ font-family: ui-monospace, SFMono-Regular, Consolas, monospace; fill: #c9d1d9; }}
-.day {{ animation: reveal .45s both; }}
-@keyframes reveal {{ from {{ opacity: .2; transform: translateY(-4px); }} to {{ opacity: 1; transform: translateY(0); }} }}
-@media (prefers-reduced-motion: reduce) {{ .day {{ animation: none; }} }}
-</style>
-<rect x="1" y="1" width="858" height="238" rx="12" fill="#0d1117" stroke="#30363d"/>
-<text x="28" y="33" font-size="14" fill="#79c0ff">unknown@github ~ $ ./contributions.sh</text>''']
-    for row, label in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
-        svg.append(f'<text x="24" y="{77 + row * 17}" font-size="10">{label}</text>')
-    last_month = None
-    for day, level, count in days:
-        week, row = divmod((day - start).days, 7)
-        x, y = 62 + week * 14, 65 + row * 17
-        if day.month != last_month:
-            svg.append(f'<text x="{x}" y="55" font-size="10">{day:%b}</text>')
-            last_month = day.month
-        svg.append(f'<rect class="day" x="{x}" y="{y}" width="11" height="14" rx="2" fill="{PALETTE[level]}" style="animation-delay:{(week + row) * .018:.3f}s"><title>{count:,} contributions on {day.isoformat()}</title></rect>')
-    svg.append(f'<text x="28" y="211" font-size="12">{total:,} contributions · {escape(span)}</text>')
-    svg.append('<text x="690" y="211" font-size="10">Less</text>')
-    for i, color in enumerate(PALETTE):
-        svg.append(f'<rect x="{724 + i * 14}" y="201" width="11" height="11" rx="2" fill="{color}"/>')
-    svg.append('<text x="797" y="211" font-size="10">More</text></svg>')
-    return "\n".join(svg) + "\n"
+    weeks = {}
+    for day, _, count in days:
+        sunday = day - timedelta(days=(day.weekday() + 1) % 7)
+        weeks[sunday] = weeks.get(sunday, 0) + count
+
+    peak = max(weeks.values())
+    buildings = []
+    for i, (sunday, count) in enumerate(weeks.items()):
+        # Keep the busiest week within 26 floors and every active week visible.
+        floors = max(1, round(26 * count / peak)) if count else 0
+        x = (i + 0.5) * 860 / len(weeks) - 7
+        height = 4 * floors
+        buildings.append(
+            f'<g class="week" transform="translate({x:.2f} 176)">'
+            f'<title>Week of {sunday}: {count:,} contributions</title>'
+            f'<rect y="{-height - 2}" width="14" height="{height + 14}" fill="#0a142b"/>'
+            f'<rect y="{-height}" width="14" height="{height}" fill="url(#windows)"/>'
+            '</g>'
+        )
+
+    first, last = days[0][0], days[-1][0]
+    return Template(SKYLINE.read_text(encoding="utf-8")).substitute(
+        total=f"{sum(weeks.values()):,}",
+        span=f"{first:%d %b %Y} – {last:%d %b %Y}",
+        buildings="\n".join(buildings),
+    )
 
 
 if __name__ == "__main__":
