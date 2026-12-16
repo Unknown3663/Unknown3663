@@ -8,7 +8,7 @@ import re
 from string import Template
 from urllib.request import Request, urlopen
 
-OUTPUT = Path(__file__).resolve().parents[1] / "assets/contrib-heatmap.svg"
+OUTPUT = Path(__file__).resolve().parents[1] / "assets/skyline.svg"
 SKYLINE = Path(__file__).with_name("skyline.svg")
 
 

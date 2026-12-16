@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="358" viewBox="0 0 580 358" role="img" aria-labelledby="title">
+  <title id="title">About Ezzat Maged</title>
+  <rect width="100%" height="100%" fill="#0b1b35"/>
+  <g text-anchor="middle" font-family="Arial, sans-serif" fill="#ffedc6">
+    <text x="146" y="59" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-style="italic" font-weight="bold">Hi, I’m Ezzat</text>
+    <text x="430" y="57" direction="rtl" font-size="37" font-weight="bold" lang="ar">أهلًا، أنا عزت</text>
+    <path fill="#ffb442" d="M290 29q1 13 12 14-11 1-12 14-1-13-12-14 11-1 12-14"/>
+    <g font-size="25" fill="#f4eee5">
+      <text x="290" y="111">I’m a developer from Cairo. I build websites</text>
+      <text x="290" y="144">in Arabic and English as <tspan fill="#ffbe61" font-weight="bold">ZezoDev.</tspan></text>
+      <text x="290" y="191">I study Tourism Guidance, built my university</text>
+      <text x="290" y="224">museum’s website and play guitar.</text>
+    </g>
+    <g fill="#ffc574" font-size="23" font-weight="bold">
+      <text x="290" y="287">TypeScript　·　React　·　Next.js</text>
+      <text x="290" y="323">GSAP　·　Supabase　·　Arch Linux</text>
+    </g>
+  </g>
+</svg>
