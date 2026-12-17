@@ -1,6 +1,6 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 -20 860 264" role="img" aria-labelledby="title desc">
   <title id="title">Ezzat’s GitHub skyline</title>
-  <desc id="desc">134 contributions, 14 Dec 2025 – 16 Dec 2026. Each building is a week, oldest on the left. More lit floors mean more contributions.</desc>
+  <desc id="desc">137 contributions, 14 Dec 2025 – 17 Dec 2026. Each building is a week, oldest on the left. More lit floors mean more contributions.</desc>
   <style>
     #still:target * { animation: none !important; }
     @media (prefers-reduced-motion: no-preference) {
@@ -120,7 +120,7 @@
 <g class="week" transform="translate(796.21 176)"><title>Week of 2026-11-22: 4 contributions</title><rect y="-18" width="14" height="30" fill="#0a142b"/><rect y="-16" width="14" height="16" fill="url(#windows)"/></g>
 <g class="week" transform="translate(812.43 176)"><title>Week of 2026-11-29: 9 contributions</title><rect y="-38" width="14" height="50" fill="#0a142b"/><rect y="-36" width="14" height="36" fill="url(#windows)"/></g>
 <g class="week" transform="translate(828.66 176)"><title>Week of 2026-12-06: 0 contributions</title><rect y="-2" width="14" height="14" fill="#0a142b"/><rect y="0" width="14" height="0" fill="url(#windows)"/></g>
-<g class="week" transform="translate(844.89 176)"><title>Week of 2026-12-13: 0 contributions</title><rect y="-2" width="14" height="14" fill="#0a142b"/><rect y="0" width="14" height="0" fill="url(#windows)"/></g>
+<g class="week" transform="translate(844.89 176)"><title>Week of 2026-12-13: 3 contributions</title><rect y="-14" width="14" height="26" fill="#0a142b"/><rect y="-12" width="14" height="12" fill="url(#windows)"/></g>
     <path stroke="#ffb150" stroke-width="2" stroke-dasharray="4 5 1 12 2 3" d="M0 185H860"/>
   </g>
   <path fill="url(#nile)" d="M0 188h860v56H0z"/>
@@ -136,6 +136,6 @@
     </g>
   </g>
 
-  <text id="total" x="28" y="28" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-style="italic" font-size="33" fill="#ffedbf">134 contributions</text>
-  <text id="dates" x="29" y="55" font-family="system-ui, sans-serif" font-size="17" font-weight="500" fill="#ffcf8a">14 Dec 2025 – 16 Dec 2026</text>
+  <text id="total" x="28" y="28" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-style="italic" font-size="33" fill="#ffedbf">137 contributions</text>
+  <text id="dates" x="29" y="55" font-family="system-ui, sans-serif" font-size="17" font-weight="500" fill="#ffcf8a">14 Dec 2025 – 17 Dec 2026</text>
 </svg>
