@@ -1,6 +1,6 @@
 <svg id="still" xmlns="http://www.w3.org/2000/svg" width="860" height="264" viewBox="0 -20 860 264" role="img" aria-labelledby="title desc">
   <title id="title">Ezzat’s GitHub skyline</title>
-  <desc id="desc">140 contributions, 21 Dec 2025 – 21 Dec 2026. Each building is a week, oldest on the left. More lit floors mean more contributions.</desc>
+  <desc id="desc">140 contributions, 21 Dec 2025 – 22 Dec 2026. Each building is a week, oldest on the left. More lit floors mean more contributions.</desc>
   <style>
     #still:target * { animation: none !important; }
     @media (prefers-reduced-motion: no-preference) {
@@ -137,5 +137,5 @@
   </g>
 
   <text id="total" x="28" y="28" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-style="italic" font-size="33" fill="#ffedbf">140 contributions</text>
-  <text id="dates" x="29" y="55" font-family="system-ui, sans-serif" font-size="17" font-weight="500" fill="#ffcf8a">21 Dec 2025 – 21 Dec 2026</text>
+  <text id="dates" x="29" y="55" font-family="system-ui, sans-serif" font-size="17" font-weight="500" fill="#ffcf8a">21 Dec 2025 – 22 Dec 2026</text>
 </svg>
